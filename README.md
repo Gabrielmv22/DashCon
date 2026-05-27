@@ -1,2 +1,0 @@
-# DashCon
-Proyecto 02
