@@ -1,6 +1,7 @@
 import { Grid } from '@mui/material';
 import AlertUI from './components/AlertUI';
 import HeaderUI from './components/HeaderUI';
+import SelectorUI from './components/SelectorUI';
 
 import './App.css';
 
@@ -22,7 +23,7 @@ function App() {
 
       {/* Selector */}
       <Grid size={{ xs: 12, md: 3 }}>
-        Elemento: Selector
+        <SelectorUI/>
       </Grid>
 
       {/* Indicadores */}
